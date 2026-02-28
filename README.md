@@ -9,4 +9,6 @@ curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
 
 ## 2. 如何使用vimrc
 
-放在主文件夹下，打开vim运行``PluginInstall``
+放在主文件夹下，打开vim
+
+按下``:``进入command模式并输入``PluginInstall``
