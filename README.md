@@ -11,4 +11,4 @@ curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
 
 放在主文件夹下，打开vim
 
-按下``:``进入command模式并输入``PluginInstall``
+按下``:``进入command模式并输入``PlugInstall``
